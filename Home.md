@@ -1,2 +1,2 @@
-[Functional Requirements](https://github.com/cmcgilvrayunm/Tonality/wiki/Non-Functional-Requirements)  
+[Functional Requirements](https://github.com/cmcgilvrayunm/Tonality/wiki/Functional-Requirements)  
 [Non-Functional Requirements](https://github.com/cmcgilvrayunm/Tonality/wiki/Non-Functional-Requirements)
