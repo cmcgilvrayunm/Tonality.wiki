@@ -1,2 +1,5 @@
 [Functional Requirements](https://github.com/cmcgilvrayunm/Tonality/wiki/Functional-Requirements)  
 [Non-Functional Requirements](https://github.com/cmcgilvrayunm/Tonality/wiki/Non-Functional-Requirements)
+[Registration Sequence Diagram](https://github.com/cmcgilvrayunm/Tonality/wiki/Registration-Sequence-Diagram)
+[Login Sequence Diagram](https://github.com/cmcgilvrayunm/Tonality/wiki/Login-Sequence-Diagram)
+[Search User Sequence Diagram](https://github.com/cmcgilvrayunm/Tonality/wiki/Search-User-Sequence-Diagram)
